@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalpnath Inter College</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h2>KIC</h2>
+  <span>Kalpnath Inter College</span>
+</header>
+
+<main class="login-container">
+  <h1>Welcome Back!</h1>
+  <p>School Management Portal</p>
+
+  <div class="login-tabs">
+    <button type="button" onclick="setRole('Admin')">Admin</button>
+    <button type="button" onclick="setRole('Teacher')">Teacher</button>
+    <button type="button" onclick="setRole('Student')">Student</button>
+  </div>
+
+  <h3 id="roleTitle">Admin Login</h3>
+
+  <form id="loginForm">
+    <input id="email" type="email"
+      placeholder="Email Address" required>
+
+    <input id="password" type="password"
+      placeholder="Password" required>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <p id="message"></p>
+</main>
+
+<footer>
+  © 2026 Kalpnath Inter College
+  <br>School Management System
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
